@@ -1,0 +1,56 @@
+.DS_Store
+Python Projects List.png
+README.md
+ec2-inventory.zip
+
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.aws-env/
+.venv/
+
+# Environment Variables
+.env
+.env.*
+
+# AWS Credentials (if stored locally)
+.aws/
+
+# Logs
+logs/
+*.log
+
+# Generated Output
+output/
+*.csv
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/

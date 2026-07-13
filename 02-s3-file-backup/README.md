@@ -1,5 +1,10 @@
 # Project 02 - S3 File Backup
 
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white&labelColor=grey)
+![AWS](https://img.shields.io/badge/AWS-S3-E05D44?logo=amazons3&logoColor=white&labelColor=grey)
+![boto3](https://img.shields.io/badge/boto3-SDK-D4A72C?labelColor=grey)
+![License](https://img.shields.io/badge/License-MIT-3DA639?labelColor=grey)
+
 ## Overview
 
 This project is a Python-based automation tool that uploads files from a local backup directory to an Amazon S3 bucket.

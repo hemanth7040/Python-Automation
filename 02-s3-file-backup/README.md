@@ -98,8 +98,15 @@ Although the project uses the boto3 helper method `upload_file()`, internally bo
 ### Clone Repository
 
 ```bash
-git clone https://github.com/<your-username>/python-devops-projects.git
+git clone https://github.com/hemanth7040/Python-Automation.git
 ```
+
+### Change Directory
+
+```bash
+cd /02-s3-file-backup
+```
+
 
 ### Install Dependencies
 
